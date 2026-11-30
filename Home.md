@@ -1,17 +1,23 @@
-Welcome to the Agentic-Dev-Tooling wiki!
+Agentic-Dev-Tooling gives your coding assistant a repeatable way to work in your project. You can install a code reviewer, take an issue through review, or check which manuals a code change affects. We maintain these tools for Concord Voice and share them for other teams to use.
 
-Agentic-Dev-Tooling is a portable library of AI development tools: skills, agents, hooks, and guardrails.
-One source tree installs into Claude Code, OpenAI Codex, GitHub Copilot, Gemini CLI, and Antigravity.
+## Where do I start?
 
-We use these tools every day to build Concord Voice. Anyone can use them.
+| If you want to… | Start here |
+| --- | --- |
+| Try a reviewer without changing your existing skills and rules | [Install a specialist profile](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Installing) |
+| Choose a client for your team | [Compare platform support](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Platform-support) |
+| Pick a skill for a particular job | [Browse the seven packs](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Plugins) |
+| Connect a project’s tests, docs, or review policy | [Configure your project](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Configuration) |
+| Turn a bug report into a reviewable change | [Work an issue](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Working-an-issue) |
+| Review code, tests, or docs against an acceptance check | [Review a change](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Reviewing-a-change) |
+| Explain a change or prepare a release | [Write and release](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Writing-and-release-workflows) |
 
-## Guides
+## Where does this behavior come from?
 
-* **[Installing](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Installing)** - Get the tools into your project, one platform at a time.
-* **[Plugins](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Plugins)** - The seven packs and what each one gives you.
-* **[Configuration](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Configuration)** - Tell the skills about your project with one optional file.
+A skill gives the assistant instructions. A specialist profile defines who does a job and which tools that role can use. A hook asks the client to run a script when a particular event occurs. Your choice of client determines which of those pieces can run. [How it works](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/How-it-works) · [Guardrails](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Guardrails)
 
-## Read this before you rely on a hook
+## My team already uses the tools
 
-Every platform supports a different subset. [CAPABILITIES.md](https://github.com/Concord-Voice/Agentic-Dev-Tooling/blob/main/CAPABILITIES.md) lists what each one keeps and what it drops, honestly.
-A guardrail that silently vanished during conversion is worse than none, because you still think it is there.
+Refresh the installed files from the tooling checkout. Preserve your project’s changes and check the result in a fresh client session. [Maintain an installation](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Maintaining-an-installation) · [Troubleshooting](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Troubleshooting)
+
+If a change belongs upstream, edit its source pack. The contributor guide shows where the files live and which checks exercise them. [Contribute a pack](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/Contributing-a-pack) · [Project source](https://github.com/Concord-Voice/Agentic-Dev-Tooling/blob/main/README.md) · [Writing credits](https://github.com/Concord-Voice/Agentic-Dev-Tooling/wiki/NOTICE)
